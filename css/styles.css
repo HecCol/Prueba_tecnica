@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    background-color: #f9f9f9;
+}
+
+header {
+    text-align: center;
+    padding: 1rem;
+    background-color: #eaeaea;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #eaeaea;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+main {
+    padding: 1rem;
+}
+
+.form-section {
+    margin-bottom: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+input, button {
+    padding: 0.5rem;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background-color: white;
+    padding: 0.75rem;
+    margin-bottom: 0.5rem;
+    border-radius: 4px;
+}
+
+.task-actions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.completed {
+    background-color: #d4edda;
+    text-decoration: line-through;
+    color: #555;
+}
+
+@media (min-width: 600px) {
+    main {
+        width: 60%;
+        margin: auto;
+    }
+
+    form {
+        flex-direction: row;
+    }
+
+    input {
+        flex: 1;
+    }
+}
